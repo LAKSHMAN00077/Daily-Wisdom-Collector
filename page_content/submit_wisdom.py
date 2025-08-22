@@ -8,7 +8,7 @@ from database import save_wisdom
 from components import display_success_message
 
 
-HF_API_TOKEN = os.getenv("HF_API_TOKEN", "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") 
+HF_API_TOKEN = os.getenv("HF_API_TOKEN", "Your_HuggingFace_API_key") 
 HF_HEADERS = {"Authorization": f"Bearer {HF_API_TOKEN}"}
 LANGUAGE_DETECTION_API_URL = "https://api-inference.huggingface.co/models/papluca/xlm-roberta-base-language-detection"
 SUMMARIZATION_API_URL = "https://api-inference.huggingface.co/models/facebook/bart-large-cnn"
@@ -120,4 +120,5 @@ def render():
                     st.markdown(f"> {summary}")
         else:
             st.warning("Please enter some text above to get a summary.")
+
 
